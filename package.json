@@ -1,5 +1,6 @@
 {
   "name": "tanstack-start-example-basic-cloudflare",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "sideEffects": false,
   "type": "module",
